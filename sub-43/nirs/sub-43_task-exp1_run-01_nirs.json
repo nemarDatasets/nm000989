@@ -1,0 +1,10 @@
+{
+  "TaskName": "exp1",
+  "SamplingFrequency": 10.0,
+  "NIRSChannelCount": 40,
+  "NIRSSourceOptodeCount": 20,
+  "NIRSDetectorOptodeCount": 20,
+  "RecordingDuration": 22.1,
+  "RecordingType": "continuous",
+  "TaskDescription": "Infant auditory prosody fNIRS (exp1, condition=vocal) at 10 Hz."
+}

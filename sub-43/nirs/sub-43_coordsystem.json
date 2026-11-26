@@ -1,0 +1,5 @@
+{
+  "NIRSCoordinateSystem": "Other",
+  "NIRSCoordinateUnits": "n/a",
+  "NIRSCoordinateSystemDescription": "2-D channel layout coordinates from FieldTrip capri_ale.lay (normalized cap space)."
+}

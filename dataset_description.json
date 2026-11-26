@@ -1,0 +1,23 @@
+{
+  "Name": "Early detection of distinct language development in infants of mothers with severe mental illness using fNIRS.",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Version": "1.0.0",
+  "Authors": [
+    "Alessandra Piatti"
+  ],
+  "EthicsApprovals": [
+    "The study was approved through North West–Greater Manchester West Research Ethics Committee (17/NW/0074) and Health Research Authority (212715). (europepmc:PMC13630572 (title-matched doi:10.1038/s44271-026-00475-y))"
+  ],
+  "ReferencesAndLinks": [
+    "https://data.mendeley.com/datasets/zcct58pryk/1"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://data.mendeley.com/datasets/zcct58pryk/1",
+      "DOI": "doi:10.17632/zcct58pryk"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}
