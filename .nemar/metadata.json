@@ -2,7 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Early detection of distinct language development in infants of mothers with severe mental illness using fNIRS.",
-  "description": "A derivative fNIRS dataset of trial-averaged hemoglobin responses (HbO and HbR concentration changes) from 60 infants, 30 born to mothers with severe mental illness and 30 controls, recorded during language-related conditions. Each SNIRF file holds one infant's averaged response for one condition, converted from FieldTrip timelock structures. The data support early detection of distinct language development in exposed infants.",
+  "description": "A derivative fNIRS dataset of trial-averaged hemodynamic responses (HbO and HbR concentration changes) from 60 infants, 30 born to mothers with severe mental illness and 30 controls, studied for early differences in language development. Each SNIRF file holds one infant's averaged response for one condition, converted from the original authors' FieldTrip timelock structures into BIDS format. Raw continuous recordings are not included.",
+  "methods_description": "Averaged responses of 22.1 s sampled at 10 Hz were exported from FieldTrip timelock structures to SNIRF (processed data type 99999) with BIDS sidecars. No filtering, averaging, baseline correction or rescaling was applied during conversion. Optode positions are 2-D layout coordinates from the authors' FieldTrip layout file.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -15,10 +16,10 @@
       "term": "fNIRS"
     },
     {
-      "term": "language development"
+      "term": "infants"
     },
     {
-      "term": "infants"
+      "term": "language development"
     },
     {
       "term": "severe mental illness"
@@ -27,7 +28,7 @@
       "term": "maternal mental health"
     },
     {
-      "term": "hemoglobin"
+      "term": "hemodynamic response"
     }
   ],
   "related_identifiers": [
@@ -66,6 +67,5 @@
     ".tsv",
     ".yml"
   ],
-  "methods_description": "Per-infant, per-condition averaged time series (22.1 s at 10 Hz) were originally stored as FieldTrip timelock structures and converted to SNIRF (processed data type 99999) with BIDS sidecars. No filtering, averaging, baseline correction or rescaling was applied during conversion. Optode coordinates are 2-D layout positions from the authors' FieldTrip layout file.",
-  "source_hash": "9d9129517633dde0a856ad04c95cb9666d2a2e220f00ceefe3ab8f5cb4313536"
+  "source_hash": "d17c4b7563a10a2e369b364ffa26e2b4b14aedba0dada3836597b3c9215f5d9d"
 }
