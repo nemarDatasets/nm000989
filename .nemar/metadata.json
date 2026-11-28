@@ -1,11 +1,35 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Early detection of distinct language development in infants of mothers with severe mental illness using fNIRS.",
+  "description": "A derivative fNIRS dataset of trial-averaged hemoglobin responses (HbO and HbR concentration changes) from 60 infants, 30 born to mothers with severe mental illness and 30 controls, recorded during language-related conditions. Each SNIRF file holds one infant's averaged response for one condition, converted from FieldTrip timelock structures. The data support early detection of distinct language development in exposed infants.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
   "authors": {
     "Alessandra Piatti": {
       "orcid": "0000-0003-0788-2600"
     }
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "language development"
+    },
+    {
+      "term": "infants"
+    },
+    {
+      "term": "severe mental illness"
+    },
+    {
+      "term": "maternal mental health"
+    },
+    {
+      "term": "hemoglobin"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.17632/zcct58pryk",
@@ -28,14 +52,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Early detection of distinct language development in infants of mothers with severe mental illness using fNIRS.",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
     "62.55 MB (301 files)"
   ],
@@ -45,23 +66,6 @@
     ".tsv",
     ".yml"
   ],
-  "description": "A BIDS-formatted functional near-infrared spectroscopy (fNIRS) dataset investigating early language development in infants of mothers with severe mental illness. The recordings were collected to detect distinct patterns of language-related brain responses in these infants at an early age. The dataset is a re-release of the original Mendeley Data deposit.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "language development"
-    },
-    {
-      "term": "infants"
-    },
-    {
-      "term": "severe mental illness"
-    },
-    {
-      "term": "maternal mental illness"
-    }
-  ],
-  "source_hash": "04f31c6b1d9d8ecea90d95e8e585d2b88a26306280b16c36808f32151e6942d8"
+  "methods_description": "Per-infant, per-condition averaged time series (22.1 s at 10 Hz) were originally stored as FieldTrip timelock structures and converted to SNIRF (processed data type 99999) with BIDS sidecars. No filtering, averaging, baseline correction or rescaling was applied during conversion. Optode coordinates are 2-D layout positions from the authors' FieldTrip layout file.",
+  "source_hash": "9d9129517633dde0a856ad04c95cb9666d2a2e220f00ceefe3ab8f5cb4313536"
 }
