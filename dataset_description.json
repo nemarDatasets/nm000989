@@ -1,9 +1,9 @@
 {
   "Name": "Early detection of distinct language development in infants of mothers with severe mental illness using fNIRS.",
   "BIDSVersion": "1.10.0",
-  "DatasetType": "raw",
+  "DatasetType": "derivative",
   "License": "CC-BY-4.0",
-  "Version": "1.0.0",
+  "Version": "1.1.0",
   "Authors": [
     "Alessandra Piatti"
   ],
@@ -11,7 +11,8 @@
     "The study was approved through North West–Greater Manchester West Research Ethics Committee (17/NW/0074) and Health Research Authority (212715). (europepmc:PMC13630572 (title-matched doi:10.1038/s44271-026-00475-y))"
   ],
   "ReferencesAndLinks": [
-    "https://data.mendeley.com/datasets/zcct58pryk/1"
+    "https://data.mendeley.com/datasets/zcct58pryk/1",
+    "https://doi.org/10.1038/s44271-026-00475-y"
   ],
   "SourceDatasets": [
     {
@@ -19,5 +20,15 @@
       "DOI": "doi:10.17632/zcct58pryk"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
+  "GeneratedBy": [
+    {
+      "Name": "Original authors' processing",
+      "Description": "Per-infant, per-condition averaged time series stored by the original authors as FieldTrip timelock structures (Mendeley Data record zcct58pryk)."
+    },
+    {
+      "Name": "nemar-digestion-framework",
+      "Description": "Format conversion only: the authors' processed export was written to SNIRF (processed data type 99999) with BIDS sidecars. No filtering, averaging, baseline correction or rescaling."
+    }
+  ]
 }

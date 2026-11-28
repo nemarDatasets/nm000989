@@ -5,6 +5,7 @@
   "NIRSSourceOptodeCount": 20,
   "NIRSDetectorOptodeCount": 20,
   "RecordingDuration": 22.1,
-  "RecordingType": "continuous",
-  "TaskDescription": "Infant auditory prosody fNIRS (exp1, condition=nonvocal) at 10 Hz."
+  "RecordingType": "epoched",
+  "TaskDescription": "Infant auditory prosody fNIRS (exp1, condition=nonvocal) at 10 Hz.",
+  "EpochLength": 22.1
 }
